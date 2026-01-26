@@ -477,6 +477,85 @@ body {
   opacity: 0.95;
 }
 
+/* Photo Gallery */
+.photo-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-top: 50px;
+  padding-top: 40px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.app.light-mode .photo-gallery {
+  border-top-color: rgba(0, 0, 0, 0.1);
+}
+
+.photo-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin: 0;
+}
+
+.photo-item img {
+  width: 100%;
+  height: 280px;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  margin-bottom: 15px;
+}
+
+.photo-item img:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+.photo-item figcaption {
+  font-size: 16px;
+  font-weight: 500;
+  opacity: 0.9;
+}
+
+.app.light-mode .photo-item figcaption {
+  color: var(--light-text-primary);
+}
+
+.app.dark-mode .photo-item figcaption {
+  color: var(--dark-text-primary);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .photo-gallery {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    margin-top: 40px;
+    padding-top: 30px;
+  }
+  
+  .photo-item img {
+    height: 250px;
+  }
+}
+
+@media (max-width: 480px) {
+  .photo-gallery {
+    gap: 20px;
+  }
+  
+  .photo-item img {
+    height: 220px;
+  }
+  
+  .photo-item figcaption {
+    font-size: 14px;
+  }
+}
+
 /* ===================================
    SKILLS SECTION
    =================================== */

@@ -133,6 +133,31 @@ function App() {
                 </p>
               </div>
             </div>
+
+            {/* Photo Gallery */}
+            <div className="photo-gallery">
+              <figure className="photo-item">
+                <img 
+                  src="/jake1.jpg" 
+                  alt="Jake in professional setting"
+                />
+                <figcaption>Professional Development</figcaption>
+              </figure>
+              <figure className="photo-item">
+                <img 
+                  src="/jake2.jpg" 
+                  alt="Jake working on a project"
+                />
+                <figcaption>At Work</figcaption>
+              </figure>
+              <figure className="photo-item">
+                <img 
+                  src="/jake3.jpg" 
+                  alt="Jake at an event"
+                />
+                <figcaption>Community Engagement</figcaption>
+              </figure>
+            </div>
           </div>
         </section>
 
